@@ -1,0 +1,11 @@
+{
+  "customers": 1200,
+  "products": 28,
+  "orders": 3600,
+  "order_items_including_duplicates": 6839,
+  "order_items_unique": 6829,
+  "marketing_spend_rows": 270,
+  "support_tickets": 1400,
+  "employees": 450,
+  "guest_orders_without_customer_id": 8
+}
